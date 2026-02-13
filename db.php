@@ -1,8 +1,8 @@
 <?php
 // db.php
-$host = 'localhost';       // usually 'localhost'
+$host = 'localhost';       
 $db   = 'mobileapps_2026B_frances_fiahagbe';     
-$user = 'frances.fiahagbe';            // your MySQL username
+$user = 'frances.fiahagbe';            
 $pass = 'Janelle_2004';                
 
 // Create connection
